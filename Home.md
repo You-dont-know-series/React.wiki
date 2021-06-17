@@ -1,7 +1,7 @@
 ## 리액트 뜯어보기 - 뜯어보기 전 키워드 정리 하고 넘어가자
 - 권순관
 - 2021.06.16
-- 
+- [참고 블로그](https://goidle.github.io/react/in-depth-react-preview/), [발표 자료](https://github.com/You-dont-know-series/React/blob/main/%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C/20210616-REACT%20%E1%84%84%E1%85%B3%E1%86%AE%E1%84%80%E1%85%B5%E1%84%8C%E1%85%A5%E1%86%AB%20%E1%84%8F%E1%85%B5%E1%84%8B%E1%85%AF%E1%84%83%E1%85%B3%20%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%85%E1%85%B5%E1%84%87%E1%85%AE%E1%84%90%E1%85%A5.pdf)
 
 ## JSX를 사용하는 이유
 - 최진우
