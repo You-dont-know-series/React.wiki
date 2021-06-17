@@ -20,5 +20,5 @@
 
 ## 웹팩은 무엇일까?
 - 최진우
--2021.06.17
+- 2021.06.17
 - [발표 자료](https://github.com/You-dont-know-series/React/blob/main/참고자료/20210617-웹팩은%20무엇일까%3F.pdf)
