@@ -22,3 +22,8 @@
 - 최진우
 - 2021.06.17
 - [발표 자료](https://github.com/You-dont-know-series/React/blob/main/참고자료/20210617-웹팩은%20무엇일까%3F.pdf)
+
+## React Hook을 사용하는 이유(1)
+- 정성훈
+- 2021.06.23
+- [발표 자료](https://github.com/You-dont-know-series/React/blob/main/%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C/ReactHook%EC%9D%84%20%EC%93%B0%EB%8A%94%20%EC%9D%B4%EC%9C%A0(1).pdf)
