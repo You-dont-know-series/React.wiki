@@ -21,7 +21,7 @@
 ## 웹팩은 무엇일까?
 - 최진우
 - 2021.06.17
-- [발표 자료](https://github.com/You-dont-know-series/React/blob/main/참고자료/20210617-웹팩은%20무엇일까%3F.pdf)
+- [관련 정리 블로그](https://wlswoo.tistory.com/73), [발표 자료](https://github.com/You-dont-know-series/React/blob/main/참고자료/20210617-웹팩은%20무엇일까%3F.pdf)
 
 ## React Hook을 사용하는 이유(1)
 - 정성훈
@@ -32,3 +32,8 @@
 - 권용빈
 - 2021.06.23
 - [참고 블로그](https://fettblog.eu/typescript-react-why-i-dont-use-react-fc/), [발표 자료](https://github.com/You-dont-know-series/React/blob/main/%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C/React.FC%EB%9E%80%20%EB%AC%B4%EC%97%87%EC%9D%BC%EA%B9%8C.pdf)
+
+## DOM, VDOM
+- 최진우
+- 2021.06.23
+- [관련 정리 블로그](https://wlswoo.tistory.com/75), [발표 자료](https://github.com/You-dont-know-series/React/blob/main/참고자료/20210623-DOM%2C%20V-DOM.pdf)
